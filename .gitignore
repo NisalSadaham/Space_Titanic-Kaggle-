@@ -1,0 +1,33 @@
+
+# Submission files
+submission.py
+submission.csv
+
+# Kaggle datasets
+dataset/
+
+# Saved models and preprocessors
+spaceship_*.json
+*.joblib
+*.pkl
+*.pth
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter files
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# IDE and editor files
+.vscode/
+.idea/
